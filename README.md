@@ -108,3 +108,7 @@ Repo-local skills are the supported Codex workflow surface for this repo. Legacy
 - Machine-readable inputs and outputs stay in JSON.
 - Formulas and planning assumptions live in Markdown docs.
 - Example JSON inputs live in `examples/`.
+
+## License
+
+Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
